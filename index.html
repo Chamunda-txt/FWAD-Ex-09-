@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechSpark 2026 | Event Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="hero-card">
+      <span class="event-badge">Annual Engineering Symposium</span>
+      <h1>TechSpark 2026</h1>
+      <p class="hero-subtitle">
+        Join fellow engineers for hands-on workshops, hackathons, and UI/UX design sprints.
+      </p>
+      <div class="event-meta">
+        <span>Date: March 28, 2026</span>
+        <span>Venue: Main Auditorium</span>
+        <span>Entry: Free for Students</span>
+      </div>
+    </header>
+
+    <main class="form-card">
+      <h2>Event Registration</h2>
+      <p class="form-desc">Fill in your details below to reserve your seat.</p>
+
+      <form id="registrationForm" novalidate>
+        <div class="form-group">
+          <label for="attendeeName">Attendee Name *</label>
+          <input type="text" id="attendeeName" placeholder="e.g., Chamunda S" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contact">Contact Number *</label>
+            <input type="tel" id="contact" placeholder="10-digit mobile number" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="eventSelect">Select Event *</label>
+            <select id="eventSelect" required>
+              <option value="">-- Choose an Event --</option>
+              <option value="Web Dev Hackathon">Web Dev Hackathon</option>
+              <option value="UI/UX Figma Sprint">UI/UX Figma Sprint</option>
+              <option value="AI & Robotics Workshop">AI &amp; Robotics Workshop</option>
+              <option value="Cloud & DevOps Bootcamp">Cloud &amp; DevOps Bootcamp</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="department">Department &amp; Year *</label>
+            <input type="text" id="department" placeholder="e.g., CSE - 1st Year" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-register">Complete Registration</button>
+      </form>
+
+      <div id="errorBox" class="alert alert-error" hidden></div>
+      <div id="successBox" class="alert alert-success" hidden></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed and Developed by <span>Chamunda S</span> &bull; FWAD Experiment 09</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
